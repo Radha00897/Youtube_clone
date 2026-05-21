@@ -1,0 +1,113 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #0f0f0f;
+  color: white;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #202020;
+  padding: 15px 20px;
+}
+
+.logo-section {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.yt-icon {
+  color: red;
+  font-size: 35px;
+}
+
+.search-box {
+  display: flex;
+  width: 45%;
+}
+
+.search-box input {
+  flex: 1;
+  padding: 10px;
+  border: none;
+  outline: none;
+  background: #121212;
+  color: white;
+  border-radius: 20px 0 0 20px;
+}
+
+.search-box button {
+  padding: 10px 20px;
+  border: none;
+  background: #303030;
+  color: white;
+  border-radius: 0 20px 20px 0;
+}
+
+.main-container {
+  display: flex;
+}
+
+.sidebar {
+  width: 220px;
+  background: #181818;
+  min-height: 100vh;
+  padding: 20px 10px;
+}
+
+.sidebar-item {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 12px;
+  border-radius: 10px;
+  margin-bottom: 10px;
+  cursor: pointer;
+}
+
+.sidebar-item:hover,
+.active {
+  background: #303030;
+}
+
+.videos {
+  flex: 1;
+  padding: 20px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 20px;
+}
+
+.video-card {
+  background: #181818;
+  border-radius: 12px;
+  overflow: hidden;
+  transition: 0.3s;
+}
+
+.video-card:hover {
+  transform: scale(1.03);
+}
+
+.video-card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.video-info {
+  padding: 15px;
+}
+
+.video-info p {
+  margin: 8px 0;
+  color: gray;
+}
